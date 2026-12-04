@@ -1,0 +1,20 @@
+{
+  "algo": "ppo",
+  "total": 1500000,
+  "n_envs": 8,
+  "n_steps": 256,
+  "epochs": 8,
+  "minibatch": 1024,
+  "gamma": 0.99,
+  "lam": 0.95,
+  "clip": 0.2,
+  "lr": 0.0003,
+  "ent": 0.0,
+  "vf": 0.5,
+  "max_grad": 0.5,
+  "seed": 0,
+  "device": "cpu",
+  "task": "run",
+  "actuator": "ideal",
+  "randomize": false
+}

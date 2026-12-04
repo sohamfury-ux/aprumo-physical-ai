@@ -1,0 +1,17 @@
+{
+  "algo": "sac",
+  "total": 150000,
+  "start": 5000,
+  "batch": 256,
+  "lr": 0.0003,
+  "gamma": 0.99,
+  "tau": 0.005,
+  "buffer": 1000000,
+  "seed": 0,
+  "device": "cpu",
+  "n_envs": 4,
+  "utd": 1.0,
+  "task": "reach",
+  "actuator": "ideal",
+  "randomize": false
+}

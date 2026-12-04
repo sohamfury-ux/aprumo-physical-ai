@@ -1,0 +1,34 @@
+{
+  "naive": {
+    "sim": {
+      "return": 4882.0,
+      "speed_mps": 5.939,
+      "fall_pct": 55.0,
+      "copper_loss_W": 462.85,
+      "T_end_max_C": 25.0
+    },
+    "hardware": {
+      "return": 12.71,
+      "speed_mps": 0.17,
+      "fall_pct": 100.0,
+      "copper_loss_W": 199.46,
+      "T_end_max_C": 45.3
+    }
+  },
+  "identified_dr": {
+    "sim": {
+      "return": 3384.66,
+      "speed_mps": 3.406,
+      "fall_pct": 0.0,
+      "copper_loss_W": 479.72,
+      "T_end_max_C": 39.0
+    },
+    "hardware": {
+      "return": 2425.12,
+      "speed_mps": 2.499,
+      "fall_pct": 5.0,
+      "copper_loss_W": 455.79,
+      "T_end_max_C": 57.8
+    }
+  }
+}

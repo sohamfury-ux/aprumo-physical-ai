@@ -1,0 +1,1 @@
+{"threshold": 0.5275247147679321, "features": ["i_rms", "i_mean_abs", "T_rise", "vib_rms", "vib_kurtosis", "vib_crest", "track_err_rms", "track_err_max", "R_25", "vib_band0", "vib_band1", "vib_band2", "vib_band3", "vib_band4", "vib_band5", "vib_band6", "vib_band7"]}

@@ -1,0 +1,42 @@
+{
+  "onnx": "artifacts\\policy_run.onnx",
+  "benchmark": {
+    "fp32": {
+      "max_abs_err_vs_torch": 1e-06,
+      "p50_us": 40.2,
+      "p99_us": 99.6,
+      "size_kB": 81.1,
+      "budget_used_pct_at_50Hz": 0.498
+    },
+    "int8": {
+      "max_abs_err_vs_torch": 0.115819,
+      "p50_us": 52.6,
+      "p99_us": 97.2,
+      "size_kB": 25.7,
+      "budget_used_pct_at_50Hz": 0.486
+    }
+  },
+  "tensorrt": "TensorRT not installed here. On the Jetson: trtexec --onnx=policy_run.onnx --fp16 --saveEngine=policy_run.engine",
+  "hardware_loop": {
+    "steps": 150,
+    "inference_p99_us": 304.1,
+    "loop_jitter_p99_us": 43.8,
+    "safety_events": 0
+  },
+  "closed_loop_on_hardware": {
+    "fp32": {
+      "return": 2251.44,
+      "speed_mps": 2.501,
+      "fall_pct": 15.0,
+      "copper_loss_W": 455.03,
+      "T_end_max_C": 56.9
+    },
+    "int8": {
+      "return": 2383.2,
+      "speed_mps": 2.452,
+      "fall_pct": 10.0,
+      "copper_loss_W": 454.72,
+      "T_end_max_C": 58.1
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "naive": {
+    "sim": {
+      "return": -16.44,
+      "final_dist_cm": 6.819,
+      "success_pct": 10.0,
+      "copper_loss_W": 11.58,
+      "T_end_max_C": 25.0
+    },
+    "hardware": {
+      "return": -26.07,
+      "final_dist_cm": 8.264,
+      "success_pct": 0.0,
+      "copper_loss_W": 52.64,
+      "T_end_max_C": 46.1
+    }
+  },
+  "nominal": {
+    "sim": {
+      "return": -14.97,
+      "final_dist_cm": 5.337,
+      "success_pct": 20.0,
+      "copper_loss_W": 13.34,
+      "T_end_max_C": 25.3
+    },
+    "hardware": {
+      "return": -50.72,
+      "final_dist_cm": 30.721,
+      "success_pct": 0.0,
+      "copper_loss_W": 22.86,
+      "T_end_max_C": 45.3
+    }
+  },
+  "identified_dr": {
+    "sim": {
+      "return": -18.68,
+      "final_dist_cm": 8.162,
+      "success_pct": 10.0,
+      "copper_loss_W": 13.7,
+      "T_end_max_C": 25.4
+    },
+    "hardware": {
+      "return": -20.0,
+      "final_dist_cm": 8.456,
+      "success_pct": 10.0,
+      "copper_loss_W": 17.63,
+      "T_end_max_C": 45.2
+    }
+  },
+  "actuatornet_dr": {
+    "sim": {
+      "return": -18.23,
+      "final_dist_cm": 8.282,
+      "success_pct": 25.0,
+      "copper_loss_W": 12.44,
+      "T_end_max_C": 25.0
+    },
+    "hardware": {
+      "return": -20.08,
+      "final_dist_cm": 8.71,
+      "success_pct": 15.0,
+      "copper_loss_W": 17.17,
+      "T_end_max_C": 45.2
+    }
+  }
+}

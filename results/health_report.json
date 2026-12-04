@@ -1,0 +1,41 @@
+{
+  "units": 48,
+  "self_tests": 1226,
+  "held_out_units": 13,
+  "anomaly_autoencoder": {
+    "auroc": 0.9937,
+    "precision": 0.783,
+    "recall": 1.0,
+    "f1": 0.878,
+    "threshold": 0.5275247147679321,
+    "mean_warning_before_failure_h": 753.8
+  },
+  "anomaly_isolation_forest_auroc": 0.8473,
+  "rul_mae_h": 101.0,
+  "rul_mae_h_degraded": 68.2,
+  "fault_type_accuracy": 1.0,
+  "fault_confusion": {
+    "labels": [
+      "bearing",
+      "winding",
+      "gear"
+    ],
+    "matrix": [
+      [
+        49,
+        0,
+        0
+      ],
+      [
+        0,
+        47,
+        0
+      ],
+      [
+        0,
+        0,
+        59
+      ]
+    ]
+  }
+}

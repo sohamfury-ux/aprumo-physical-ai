@@ -1,0 +1,78 @@
+{
+  "param_table": {
+    "kt": {
+      "datasheet": 0.1,
+      "identified": 0.092841,
+      "ground_truth": 0.093
+    },
+    "rotor_J": {
+      "datasheet": 4e-05,
+      "identified": 4e-05,
+      "ground_truth": 5.2e-05
+    },
+    "viscous": {
+      "datasheet": 0.04,
+      "identified": 0.066597,
+      "ground_truth": 0.065
+    },
+    "coulomb": {
+      "datasheet": 0.3,
+      "identified": 0.411366,
+      "ground_truth": 0.42
+    },
+    "backlash": {
+      "datasheet": 0.003,
+      "identified": 0.00578,
+      "ground_truth": 0.006
+    },
+    "stribeck": {
+      "datasheet": 0.1,
+      "identified": 0.235233,
+      "ground_truth": 0.25
+    },
+    "tau_i": {
+      "datasheet": 0.0004,
+      "identified": 0.001132,
+      "ground_truth": 0.0009
+    },
+    "R_th": {
+      "datasheet": 1.8,
+      "identified": 2.467124,
+      "ground_truth": 2.3
+    },
+    "C_th": {
+      "datasheet": 120.0,
+      "identified": 93.857372,
+      "ground_truth": 95.0
+    }
+  },
+  "replay": {
+    "nominal (datasheet)": {
+      "q_rmse_mrad": 25.555,
+      "torque_rmse_Nm": 1.41
+    },
+    "identified": {
+      "q_rmse_mrad": 2.2,
+      "torque_rmse_Nm": 0.2223
+    },
+    "ActuatorNet": {
+      "q_rmse_mrad": 34.522,
+      "torque_rmse_Nm": 1.5207
+    }
+  },
+  "actuator_net_val_torque_rmse": 0.4162,
+  "autotune_step_0p5rad": {
+    "factory": {
+      "kp": 60.0,
+      "kd": 1.5,
+      "overshoot_pct": 2.78,
+      "settle_ms": 242.0
+    },
+    "auto-tuned": {
+      "kp": 289.87,
+      "kd": 5.204,
+      "overshoot_pct": 0.0,
+      "settle_ms": 68.0
+    }
+  }
+}

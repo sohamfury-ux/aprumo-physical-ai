@@ -1,0 +1,14 @@
+numpy
+scipy
+pandas
+matplotlib
+pillow
+scikit-learn
+numba
+torch>=2.0
+tensorboard
+mujoco>=3.1
+gymnasium>=0.29
+onnx
+onnxruntime
+pytest
